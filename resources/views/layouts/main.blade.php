@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title style="text-transform: uppercase;">{{ $title }} | PEMILIHAN SPEDA LISTRIK | SPK SAW</title>
+    <title style="text-transform: uppercase;">{{ $title }} | PEMILIHAN SEPEDA LISTRIK | SPK SAW</title>
 
     <!-- Custom fonts for this template -->
     <link href="/assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
@@ -133,7 +133,7 @@
 
                                     <span
                                         class="mr-2 d-none d-lg-inline text-gray-600 small">{{ auth()->user()->name }}</span>
-                                    <img class="img-profile rounded-circle" src="/assets/img/undraw_profile.svg">
+                                    <img class="img-profile rounded-circle" src="/assets/img/avatar.png">
                                 </a>
                                 <!-- Dropdown - User Information -->
                                 <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"

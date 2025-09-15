@@ -11,16 +11,16 @@
   --lightBlue: rgba(0, 64, 128, 0.2);
   --intenseBlue: #46b3e6;
 }
-
+/*Halaman Login*/
 :focus {
   outline: 2px solid #f8dc88;
 }
-
+/*Halaman dasar/umum (semua halaman)*/
 html {
   line-height: 1.15;
   -webkit-text-size-adjust: 100%;
 }
-
+/*Halaman Login*/
 body {
   min-height: 100vh;
   margin: 0;
@@ -29,21 +29,21 @@ body {
   color: var(--darkBlue);
   background-color: #fdfdfd;
 }
-
+/*Halaman Dashboard*/
 .container {
   min-height: 100vh;
   display: grid;
   grid-gap: 40px;
   align-content: center;
 }
-
+/* Konten utama form login dan form input kriteria */
 .main {
   display: block;
   align-self: start;
 }
-
+/*Halaman Login*/
 button,
-input,
+input, /*Halaman kriteria dan tambah kriteria*/
 select,
 textarea {
   font-family: inherit;
@@ -109,29 +109,29 @@ button:-moz-focusring,
 .github-corner svg:hover {
   fill: #5c2a9d;
 }
-
+/*Halaman Dashboard*/
 .header {
   align-self: center;
   text-align: center;
 }
-
+/*Halaman Dashboard*/
 .header__title {
   margin: 0;
   font-size: 2em;
   line-height: 1.2;
 }
-
+/*Halaman Dashboard*/
 .header__description {
   margin-bottom: 3rem;
   font-size: 1em;
   line-height: 1.4;
 }
-
+/* form login*/
 main.submission {
   align-self: center;
   justify-self: center;
 }
-
+/* judul form login*/
 h2.submission {
   text-align: center;
 }
@@ -140,11 +140,11 @@ h2.submission {
   width: 100%;
   border-style: none;
 }
-
+/*Halaman kriteria dan tambah kriteria*/
 label {
   cursor: pointer;
 }
-
+/*Halaman Dashboard*/
 @media (min-width: 700px) {
   .container {
     grid-template-columns: 1fr 1fr;
@@ -158,7 +158,7 @@ label {
     grid-row: 1;
   }
 }
-
+/*Halaman subkriteria / progres bar*/
 .progressbar {
   margin: 2rem 1rem 2rem;
   display: flex;
@@ -167,17 +167,17 @@ label {
   counter-reset: list;
   height: 20px;
 }
-
+/* setiap langkah pada progres bar */
 .progressbar__step {
   position: relative;
   width: 20%;
   line-height: 1.4;
 }
-
+/* langkah aktif diberi warna hijau muda*/
 .progressbar__step.active:before {
   background-color: var(--lightGreen);
 }
-
+/* garis penghubung antar langkah */
 .progressbar__step:nth-child(2)::after,
 .progressbar__step:nth-child(3)::after,
 .progressbar__step:nth-child(4)::after,
@@ -191,7 +191,7 @@ label {
   height: 2px;
   background-color: var(--lightBlue);
 }
-
+/* garis aktif diberi warna hijau muda*/
 .progressbar__step.active:nth-child(2)::after,
 .progressbar__step.active:nth-child(3)::after,
 .progressbar__step.active:nth-child(4)::after,
@@ -212,7 +212,7 @@ label {
   border: 3px solid var(--lightBlue);
   border-radius: 100%;
 }
-
+/* form preferensi */
 .survey {
   display: flex;
   flex-direction: column;
@@ -241,7 +241,7 @@ label {
   font-size: 0.95rem;
   color: var(--darkGrey);
 }
-
+/* pesan eror saat validasi */
 .error-message {
   --errClr: #b80d57;
   height: 14px;
@@ -270,7 +270,7 @@ label {
   z-index: 1;
   cursor: pointer;
 }
-
+/* input skala penilaian (1-5) preferensi kriteria */
 .survey__panel__period label {
   display: inline-block;
   position: relative;

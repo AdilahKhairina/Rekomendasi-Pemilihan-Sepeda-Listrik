@@ -36,7 +36,7 @@ class SubKriteriaController extends Controller
             'bobot' => 'required',
         ];
         $pesan = [
-            'sub_kriteria.required' => 'Sub Kriseria Tidak Boleh Kosong',
+            'sub_kriteria.required' => 'Sub Kriteria Tidak Boleh Kosong',
             'bobot.required' => 'Bobot Tidak Boleh Kosong',
         ];
 

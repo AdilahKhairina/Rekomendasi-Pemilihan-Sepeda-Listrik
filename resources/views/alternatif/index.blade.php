@@ -15,8 +15,8 @@
                     <thead>
                         <th>Kode</th>
                         <th>Alternatif</th>
-                        <th>Nama Motor</th>
                         <th>Type</th>
+                        <th>Nama Sepeda</th>
                         <th>Gambar</th>
                         <th>Action</th>
                     </thead>

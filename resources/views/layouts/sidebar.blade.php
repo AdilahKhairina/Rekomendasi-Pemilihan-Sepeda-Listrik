@@ -7,7 +7,7 @@
             {{-- <i class="fas fa-laugh-wink"></i> --}}
         </div>
         {{-- <img src="/assets/img/logo.png" height="40" alt=""> --}}
-        <div class="sidebar-brand-text mx-3">PEMILIHAN SPEDA LISTRIK</div>
+        <div class="sidebar-brand-text mx-3">PEMILIHAN SEPEDA LISTRIK</div>
     </a>
 
     <!-- Divider -->

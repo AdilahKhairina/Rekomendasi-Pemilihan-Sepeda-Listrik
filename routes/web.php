@@ -26,7 +26,12 @@ use Illuminate\Http\Request;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
+// home --------------------
 
+Route::get('/', function () {
+    return view('landingpage');
+})->name('home');
+//---------------
 Route::get('/dashboard', function () {
     $data = [
         'title' => 'Dashboard',
@@ -89,15 +94,24 @@ Route::post('/upload-excel', function (Request $request) {
     ';
 })->middleware('auth');
 
-Route::get('/', function () {
+
+Route::get('/rekomendasi', function () {
     return view('rekomendasi', [
         'kriterias' => Kriteria::all()
     ]);
 });
 
+Route::get('/rekomendasi', function () {
+    return view('rekomendasi');
+})->name('rekomendasi');
+
 Route::post('/normalisasi-user', [PerhitunganController::class, 'normalisasi_user']);
 
-
+Route::post('/rekomendasi', [PerhitunganController::class, 'proses']);
+Route::get('/detail-alternatif/{alternatif}', function ($alternatif) {
+    $alt = \App\Models\Alternatif::where('alternatif', $alternatif)->first();
+    return response()->json($alt);
+});
 
 
 // Route::get('/masukan-sub', function () {

@@ -46,7 +46,7 @@ class KriteriaController extends Controller
             'kode.unique' => "Kode sudah ada",
             'kriteria.required' => "Kriteria tidak boleh kosong",
             'atribut.required' => "Atribut tidak boleh kosong",
-            'bobot.required' => "Atribut tidak boleh kosong",
+            'bobot.required' => "Bobot tidak boleh kosong",
         ];
         $validator = Validator::make($request->all(), $rules, $pesan);
         if ($validator->fails()) {
@@ -124,6 +124,8 @@ class KriteriaController extends Controller
     /**
      * Remove the specified resource from storage.
      */
+
+     
     public function destroy(Kriteria $kriteria, Request $request)
     {
         Kriteria::where('uuid', $request->uuid)->delete();

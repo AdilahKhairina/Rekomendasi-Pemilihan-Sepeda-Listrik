@@ -22,12 +22,12 @@
                                 <input type="number" id="alternatif" name="alternatif" class="form-control" placeholder="Masukan Hanya Angka Saja">
                             </div>
                             <div class="form-group mb-3">
-                                <label for="keterangan" class="form-label">Nama Sepeda</label>
+                                <label for="keterangan" class="form-label">Type</label>
                                 <input type="text" name="keterangan" id="keterangan" class="form-control" placeholder="" />
                             </div>
                             <div class="form-group mb-3">
-                                <label for="type">Type</label>
-                                <textarea name="type" class="form-control" id="type" placeholder="Masukan Nama Motor"></textarea>
+                                <label for="type">Nama Sepeda</label>
+                                <textarea name="type" class="form-control" id="type" placeholder="Masukan Nama Sepeda"></textarea>
 
                             </div>
                             <div class="form-group mb-3">
@@ -36,10 +36,10 @@
                             </div>
                             <div class="form-group mb-3">
                                 <label for="batrai" class="form-label">Baterai</label>
-                                <input type="text" name="batrai" id="batrai" class="form-control" placeholder="" />
+                                <input type="text" name="batrai" id="baterai" class="form-control" placeholder="" />
                             </div>
                             <div class="form-group mb-3">
-                                <label for="power" class="form-label">Power</label>
+                                <label for="power" class="form-label">Motor Power</label>
                                 <input type="text" name="power" id="power" class="form-control" placeholder="" />
                             </div>
                         </div>
@@ -49,11 +49,11 @@
                                 <input type="text" name="kecepatan" id="kecepatan" class="form-control" placeholder="" />
                             </div>
                             <div class="form-group mb-3">
-                                <label for="jarak" class="form-label">Jarak</label>
+                                <label for="jarak" class="form-label">Jarak Tempuh</label>
                                 <input type="text" name="jarak" id="jarak" class="form-control" placeholder="" />
                             </div>
                             <div class="form-group mb-3">
-                                <label for="daya" class="form-label">Daya</label>
+                                <label for="daya" class="form-label">Daya Angkut</label>
                                 <input type="text" name="daya" id="daya" class="form-control" placeholder="" />
                             </div>
                             <div class="mb-3">

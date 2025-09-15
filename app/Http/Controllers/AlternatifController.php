@@ -30,7 +30,7 @@ class AlternatifController extends Controller
         $pesan = [
             'alternatif.required' => 'Alternatif tidak boleh kosong!',
             'alternatif.unique' => 'Alternatif sudah ada!',
-            'keterangan.required' => 'Ketarangan tidak boleh kosong!',
+            'keterangan.required' => 'Keterangan tidak boleh kosong!',
         ];
         $validator = Validator::make($request->all(), $rules, $pesan);
         if ($validator->fails()) {
@@ -59,7 +59,7 @@ class AlternatifController extends Controller
         ];
         $pesan = [
             'alternatif.required' => 'Alternatif tidak boleh kosong!',
-            'keterangan.required' => 'Ketarangan tidak boleh kosong!',
+            'keterangan.required' => 'Keterangan tidak boleh kosong!',
         ];
         $cek = Alternatif::where('uuid', $request->uuid)->first();
         if ($cek->alternatif == $request->alternatif) {
